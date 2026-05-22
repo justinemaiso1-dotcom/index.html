@@ -1,0 +1,187 @@
+22 May, 10:17
+
+index.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Socialift</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#222;
+}
+
+header{
+background:#0b5ed7;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:2.5rem;
+}
+
+header p{
+margin-top:10px;
+font-size:1.1rem;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+.hero h2{
+font-size:2rem;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+line-height:1.7;
+font-size:1.1rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:#0b5ed7;
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#084298;
+}
+
+.services{
+padding:50px 20px;
+}
+
+.services h2{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0b5ed7;
+}
+
+.contact{
+background:#0b5ed7;
+color:white;
+padding:50px 20px;
+text-align:center;
+}
+
+.contact a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>The Socialift</h1>
+<p>Empowering Communities Through Social Work</p>
+</header>
+
+<section class="hero">
+<h2>Welcome to The Socialift</h2>
+<p>
+The Socialift is a platform focused on social work awareness,
+community empowerment, youth mentorship, advocacy, and positive social change.
+</p>
+
+<a class="btn" href="https://wa.me/254738757840">
+Join Our WhatsApp
+</a>
+</section>
+
+<section class="services">
+<h2>What We Do</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Community Support</h3>
+<p>
+Supporting vulnerable groups through outreach programs and advocacy.
+</p>
+</div>
+
+<div class="card">
+<h3>Youth Empowerment</h3>
+<p>
+Helping young people build confidence, skills, and opportunities.
+</p>
+</div>
+
+<div class="card">
+<h3>Mental Health Awareness</h3>
+<p>
+Promoting mental wellness and emotional support in communities.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="contact">
+<h2>Contact The Socialift</h2>
+<p>Phone: 0738 757840</p>
+<p>Email: justinemaiso946@gmail.com</p>
+<br>
+<a href="https://wa.me/254738757840">Chat on WhatsApp</a>
+</section>
+
+<footer>
+<p>© 2026 The Socialift | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
